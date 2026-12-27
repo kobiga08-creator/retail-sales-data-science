@@ -35,4 +35,4 @@ An Advanced Data Science project analyzing retail sales data using Python, Explo
 ## Conclusion
 This project demonstrates how data science and machine learning can help retailers understand customer behavior, analyze sales trends and forecast future revenue.
 
-**Author:** Kobiga
+**Author:** Kobiga S
